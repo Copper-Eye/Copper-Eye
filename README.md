@@ -35,6 +35,6 @@ A utility for bulk-processing PDF files to standardize and clone metadata struct
 ---
 
 ### 💻 Tech Stack
-- **Languages:** Python, C++, Bash, JavaScript, MERN Stack, Electron
+- **Languages:** Python, C++, Bash, JavaScript, MERN Stack
 - **Systems:** Web, Networking, Docker, macOS Automation
 - **Focus:** Data Privacy, Local-First Architecture, Workflow Optimization
